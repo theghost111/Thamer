@@ -189,7 +189,7 @@ const App: React.FC = () => {
               </div>
 
               <h1 className="text-3xl md:text-4xl font-extrabold text-gray-800 mb-1">
-                مشروع: الروبوت المتكلم
+                الطالب المبتكر
               </h1>
               <div className="flex items-center justify-center md:justify-start gap-2 mb-2">
                 <span className="text-xl text-indigo-600 font-bold">الطالب المبتكر:</span>
